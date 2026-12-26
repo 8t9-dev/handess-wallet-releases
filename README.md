@@ -14,18 +14,18 @@ This repository contains release downloads and metadata. The GPLv3 source code i
 
 | Version | Platform | File | SHA-256 |
 | --- | --- | --- | --- |
-| **0.3.11 beta** | Windows 10/11 x64 | **[Handess-Wallet-0.3.11.msi](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.11/Handess-Wallet-0.3.11.msi)** (97.8 MB) | `2217E01B557C36500D5F9E675256484EC0B92FB3348FCB2D4E0EB75EC2640186` |
-| **0.3.11 beta** | Linux x64 (portable) | **[Handess-Wallet-0.3.11-x86_64.AppImage](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.11/Handess-Wallet-0.3.11-x86_64.AppImage)** (122.2 MB) | `89A54B5E32E49D1F81A76548639B781CEDCF2BB7C4269080DFA88FF762CD0041` |
-| **0.3.11 beta** | Ubuntu / Debian x64 | **[Handess-Wallet-0.3.11-amd64.deb](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.11/Handess-Wallet-0.3.11-amd64.deb)** (82.6 MB) | `57A4656D8B894B8EEF1BC582E5C495478430406E884258A600D13FAFFED3283C` |
-| **0.3.11 beta** | Fedora / RHEL x64 | **[Handess-Wallet-0.3.11-x86_64.rpm](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.11/Handess-Wallet-0.3.11-x86_64.rpm)** (81.0 MB) | `56C275D2F4DA928FB13B4AE5372348FDB136073CEEA27A83C9E559DB28F1165D` |
-| **Optional runtime** | Windows x64 | **[Handess-HSD-Runtime-8.0.0-win-x64.zip](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.11/Handess-HSD-Runtime-8.0.0-win-x64.zip)** (79.5 MB) | `332930EC7D336DD98F82408413FA539ED240D4B7976BE0D05B008C5C2BDBB8DA` |
-| **Optional runtime** | Linux x64 | **[Handess-HSD-Runtime-8.0.0-linux-x64.zip](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.11/Handess-HSD-Runtime-8.0.0-linux-x64.zip)** (53.3 MB) | `45BBB5B5BB8B1A9DC7AB9F5F1DBDAE9DB2F301EEE684D4EAC38A6BB1FD15DADE` |
+| **0.3.12 beta** | Windows 10/11 x64 | **[Handess-Wallet-0.3.12.msi](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.12/Handess-Wallet-0.3.12.msi)** (97.8 MB) | `903060592FBAC83F76A75E51C0300938CAFDBBCEDF43BFAA470719B1547C62C3` |
+| **0.3.12 beta** | Linux x64 (portable) | **[Handess-Wallet-0.3.12-x86_64.AppImage](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.12/Handess-Wallet-0.3.12-x86_64.AppImage)** (122.3 MB) | `D60AFBC52C40ABAEF48F615843528A1EB90EA7081E7285701770F533BDB13907` |
+| **0.3.12 beta** | Ubuntu / Debian x64 | **[Handess-Wallet-0.3.12-amd64.deb](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.12/Handess-Wallet-0.3.12-amd64.deb)** (82.6 MB) | `0BA24A9AF5C343D36FDAF46B834D110D4016B048ABFE2097EFD1157200BE6AA9` |
+| **0.3.12 beta** | Fedora / RHEL x64 | **[Handess-Wallet-0.3.12-x86_64.rpm](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.12/Handess-Wallet-0.3.12-x86_64.rpm)** (81.0 MB) | `137AD27315C2BE23922B886A5C4B94DFEF2FCEA6A5F583FA5464A94126B5A8DB` |
+| **Optional runtime** | Windows x64 | **[Handess-HSD-Runtime-8.0.0-win-x64.zip](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.12/Handess-HSD-Runtime-8.0.0-win-x64.zip)** (79.5 MB) | `332930EC7D336DD98F82408413FA539ED240D4B7976BE0D05B008C5C2BDBB8DA` |
+| **Optional runtime** | Linux x64 | **[Handess-HSD-Runtime-8.0.0-linux-x64.zip](https://github.com/8t9-dev/handess-wallet-releases/releases/download/v0.3.12/Handess-HSD-Runtime-8.0.0-linux-x64.zip)** (53.3 MB) | `45BBB5B5BB8B1A9DC7AB9F5F1DBDAE9DB2F301EEE684D4EAC38A6BB1FD15DADE` |
 
 The app packages contain the wallet only. The optional runtime contains Node.js 24.15.0 and hsd 8.0.0 and is used by the setup wizard for **New to Handshake** users. Existing Node.js or HSD installations are detected and can be reused.
 
 All files are also on the [Releases](https://github.com/8t9-dev/handess-wallet-releases/releases) page.
 
-> **0.3.10 and earlier are superseded.** 0.3.11 fixes marketplace purchases that could not be paid while a name transfer was in progress. 0.3.10 fixed DGB Electrum connections that failed with `use server.version to identify client` on ElectrumX 2.0 servers. 0.3.9 relicensed Handess Wallet under **GPLv3** and published the source code; the proprietary EULA acceptance gate is removed, and the license is available in **Settings → About & Legal**. 0.3.8 fixed the swap progress display, added opt-in auto-complete for accepted swaps, and added a DGB reconnect button. 0.3.7 added HNS claim diagnostics and recovery, including the HNS transaction format fix that made claims valid.
+> **0.3.11 and earlier are superseded.** 0.3.12 adds a search field to Transaction History, fixes false "Pending Redeems" for registered winning bids with per-bid auction state, corrects auction history amounts and Vickrey excess-bid refunds, and accepts URL/punctuation tags in bulk tagging. 0.3.11 fixed marketplace purchases that could not be paid while a name transfer was in progress. 0.3.10 fixed DGB Electrum connections that failed with `use server.version to identify client` on ElectrumX 2.0 servers. 0.3.9 relicensed Handess Wallet under **GPLv3** and published the source code; the proprietary EULA acceptance gate is removed, and the license is available in **Settings → About & Legal**. 0.3.8 fixed the swap progress display, added opt-in auto-complete for accepted swaps, and added a DGB reconnect button. 0.3.7 added HNS claim diagnostics and recovery, including the HNS transaction format fix that made claims valid.
 
 ---
 
@@ -66,45 +66,45 @@ New users can use the setup wizard to install a private Node.js + HSD runtime. E
 ### Ubuntu / Debian
 
 ```bash
-sudo apt install ./Handess-Wallet-0.3.11-amd64.deb
+sudo apt install ./Handess-Wallet-0.3.12-amd64.deb
 handess-wallet
 ```
 
 ### Fedora / RHEL
 
 ```bash
-sudo dnf install ./Handess-Wallet-0.3.11-x86_64.rpm
+sudo dnf install ./Handess-Wallet-0.3.12-x86_64.rpm
 handess-wallet
 ```
 
 openSUSE may require allowing the unsigned package:
 
 ```bash
-sudo zypper install --allow-unsigned-rpm ./Handess-Wallet-0.3.11-x86_64.rpm
+sudo zypper install --allow-unsigned-rpm ./Handess-Wallet-0.3.12-x86_64.rpm
 ```
 
 ### AppImage (portable)
 
 ```bash
-chmod +x Handess-Wallet-0.3.11-x86_64.AppImage
-./Handess-Wallet-0.3.11-x86_64.AppImage
+chmod +x Handess-Wallet-0.3.12-x86_64.AppImage
+./Handess-Wallet-0.3.12-x86_64.AppImage
 ```
 
 If FUSE is unavailable, run:
 
 ```bash
-./Handess-Wallet-0.3.11-x86_64.AppImage --appimage-extract-and-run
+./Handess-Wallet-0.3.12-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The setup wizard can be re-run later from **Settings → Node & HSD setup**.
 
-### Upgrading from 0.3.10
+### Upgrading from 0.3.11
 
-There is **no auto-updater**. Download and install 0.3.11 on both PCs. Wallet data, swap history, and HSD data live outside the install directory and are preserved. Back up your seed phrase first.
+There is **no auto-updater**. Download and install 0.3.12. Wallet data, swap history, and HSD data live outside the install directory and are preserved. Back up your seed phrase first.
 
-Purchases that are waiting on a transfer should update after upgrading: open **My Purchases** and let the status refresh. A transfer that is in progress on-chain should show **Transfer detected** and enable **Pay seller**.
+After upgrading, open **History** to use the search field and check corrected auction amounts. Open **Auctions** to see the corrected Won/Lost state: registered winning bids appear as settled, while genuinely unredeemed losing bids remain available to redeem.
 
-The DGB Electrum handshake fix from 0.3.10, the GPLv3 license and public source from 0.3.9, and the auto-complete toggle, per-swap opt-in, locked-wallet pause/resume, and DGB reconnect button from 0.3.8 are retained.
+The marketplace transfer detection fix from 0.3.11, the DGB Electrum handshake fix from 0.3.10, the GPLv3 license and public source from 0.3.9, and the auto-complete toggle, per-swap opt-in, locked-wallet pause/resume, and DGB reconnect button from 0.3.8 are retained.
 
 ---
 
@@ -113,7 +113,7 @@ The DGB Electrum handshake fix from 0.3.10, the GPLv3 license and public source 
 ### Windows (PowerShell)
 
 ```powershell
-Get-FileHash .\Handess-Wallet-0.3.11.msi -Algorithm SHA256
+Get-FileHash .\Handess-Wallet-0.3.12.msi -Algorithm SHA256
 Get-FileHash .\Handess-HSD-Runtime-8.0.0-win-x64.zip -Algorithm SHA256
 ```
 
@@ -127,12 +127,14 @@ The same checksums are attached to the release as `SHA256SUMS.txt`.
 
 ---
 
-## What is in 0.3.11
+## What is in 0.3.12
 
-- **Marketplace transfer detection fixed** — Handshake has no `TRANSFER` name state. A transferring name stays `CLOSED` with a non-zero `transfer` height, and hsd pays the transfer coin back to the seller while encoding the buyer in the `TRANSFER` covenant. 0.3.11 treats `transfer > 0` as an active transfer, decodes the covenant to verify the buyer, and scopes matching by the name hash so an unrelated transfer to the same address cannot be attributed to another name.
-- **Pay seller enabled from the chain** — the button is enabled as soon as the on-chain transfer is verified, even if a Nostr relay update was missed, and the payment path re-checks the chain before sending.
-- **Finalization detected** — the owner coin is read through hsd's `coin/:hash/:index` endpoint. The previous `getcoin` JSON-RPC call does not exist on hsd's HTTP API, so finalization was never detected.
-- **Purchase polling** — pending, transferred, and paid purchases are refreshed from the chain instead of relying only on the seller's status event, with clearer states for transfer, cancellation, and finalization.
+- **Transaction History search** — the History page has a search field that filters the loaded history as you type. It matches names (ASCII and Unicode), event text, TX type, transaction hashes, block height or unconfirmed status, amounts and fees, and dates; multiple words are combined with AND. The header shows "X of Y transactions", **Export CSV** exports the filtered rows, and **Clear search** (or Esc) restores the full list.
+- **Pending Redeems fixed** — auction state is tracked per bid. Each own bid is linked to its own REVEAL by exact prevout, and a bid is settled once its reveal output has been spent (REGISTER spends the winner's reveal output; REDEEM spends a losing bid's reveal output). Registered winning bids are no longer reported as "Pending Redeems"; genuinely unspent losing bids remain redeemable, including on names with more than one own bid. Won-but-unregistered names appear as wins to claim.
+- **Vickrey refunds reflected** — at registration the winner pays the second-highest bid and the excess above it is returned automatically as wallet change (minus the register transaction fee). The Won tab shows the second-highest price paid, and history amounts show the blind refund on REVEAL and the excess-bid refund on REGISTER, with fees listed once in the Fee column.
+- **Name Detail wallet bids fixed** — the wallet bid and reveal section loads through hsd's `/wallet/:id/auction/:name` endpoint and labels each bid as Registered, Won — Unregistered, Redeemed, Lost — Redeemable, or Revealed.
+- **Bulk tags accept URLs and punctuation** — tags such as `https://8t9.dev` are accepted; empty values, whitespace, `<`/`>`, control characters, and values over 250 UTF-8 bytes are still rejected.
+- **Everything from 0.3.11**, including marketplace transfer detection, on-chain `Pay seller`, finalization detection, and purchase polling.
 - **Everything from 0.3.10**, including the DGB Electrum `server.version` handshake fix for ElectrumX 2.0.
 - **Everything from 0.3.9**, including the GPLv3 license, removal of the proprietary EULA gate, the published source code, and updated legal notices.
 - **Everything from 0.3.8**, including the completed-progress fix, opt-in auto-complete swaps, per-swap auto opt-in, locked-wallet pause/resume, and the DGB reconnect button.
@@ -156,7 +158,7 @@ The same checksums are attached to the release as `SHA256SUMS.txt`.
 - **No auto-updater.** Check the Releases page for new versions and install them manually.
 - **A fresh HSD chain is large and slow to sync.** Reuse existing HSD data where possible.
 - **Swaps are beta.** A funded HNS ↔ DGB swap has completed end-to-end, but payout delivery can still require the recovery workflow from the 0.3.7 release notes. Use small amounts where possible. Escrow has not completed a funded end-to-end trade on both chains yet.
-- **Auto-complete is opt-in and local.** Both PCs must run 0.3.11 and enable the toggle for a hands-off swap. HNS funding pauses if the wallet is locked; the passphrase must be entered once. Refunds remain manual, and offers are never auto-accepted.
+- **Auto-complete is opt-in and local.** Both PCs must run 0.3.12 and enable the toggle for a hands-off swap. HNS funding pauses if the wallet is locked; the passphrase must be entered once. Refunds remain manual, and offers are never auto-accepted.
 - **DGB-side payouts use the selected HNS wallet.** Auto-complete claims HNS to the currently selected HNS wallet. Select the intended wallet before enabling it.
 - **Escrow is non-custodial but not risk-free.** The arbiter can collude with either party, lost keys can deadlock funds, and there is no automatic arbiter notification.
 - **Marketplace and swaps depend on Nostr relays.** Purchase payment uses the Handshake chain as the source of truth for transfer state.
